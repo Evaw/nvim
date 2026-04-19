@@ -2,7 +2,8 @@ local utils = require("telescope.utils")
 return {
     "nvim-telescope/telescope.nvim",
 
-    tag = "0.1.5",
+    -- Pin to last nvim 0.10-compatible commit (requires >= 0.11.7 on main)
+    rev = "5255aa2",
 
     dependencies = {
         "nvim-lua/plenary.nvim"
